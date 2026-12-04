@@ -1,5 +1,5 @@
 // Name: 0.95 or We Delete the Repo
-// Char count: 29
+// Char count: 26
 // Test command: mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 import { writeFileSync, mkdirSync } from 'node:fs';
